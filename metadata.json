@@ -1,0 +1,6 @@
+{
+  "name": "مولد خلفيات الهاتف - AI Wallpaper Generator",
+  "description": "تطبيق ذكي لإنشاء وتحميل خلفيات الهواتف عالية الدقة (1K, 2K, 4K) يومياً باستخدام الذكاء الاصطناعي ومساعد مخصص للتصميم.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
